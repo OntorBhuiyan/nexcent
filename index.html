@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | To Learn More - Nexcent</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="images/fav-icon.png" type="image/x-icon" />
+
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+
+    <!-- tailwind CSS & dasiy UI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- fonts -->
+    <link rel="stylesheet" href="fonts/Rubik/" />
+
+    <!-- CSS style sheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- navber section start -->
+    <section class="navbar-sec bg-base-100 shadow-sm sticky top-0 z-10">
+      <div class="container mx-auto">
+        <div class="navbar px-0 py-[15px]">
+          <div class="navbar-start">
+            <div class="dropdown mx-[20px] md:mx-[0px] lg:mx-[0px]">
+              <div tabindex="0" role="button" class="btn btn-ghost pl-0 md:pl-0 lg:pl-0 lg:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16"/></svg>
+              </div>
+              <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Home</a></li>
+                <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Service</a></li>
+                <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Feature</a></li>
+                <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Product</a></li>
+                <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Testimonial</a></li>
+                <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">FAQ</a></li>
+              </ul>
+            </div>
+            <a href="#" class="mr-[0px] ml-[0px] md:mr-[0px] md:mx-[220px] lg:mr-[60px] lg:ml-[0px]"><img src="images/main-logo.png" alt=""/></a>
+          </div>
+          <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+              <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Home</a></li>
+              <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Service</a></li>
+              <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Feature</a></li>
+              <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Product</a></li>
+              <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">Testimonial</a></li>
+              <li><a class="medium text-[16px] text-[#18191F] hover:bg-transparent">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="navbar-end px-0 mr-[20px] md:mr-[0px] lg:mr-[0px]">
+            <a class="btn medium text-[14px] text-[#4CAF4F] px-[20px] py-[10px] mr-[5px] border-0 hover:bg-[#4CAF4F] hover:text-white transition-all duration-300 ease-in-out active:bg-[#4CAF4F] active:text-white">Login</a>
+            <a class="btn medium text-[14px] text-[#4CAF4F] px-[20px] py-[10px] ml-[5px] border-0 hover:bg-[#4CAF4F] hover:text-white transition-all duration-300 ease-in-out active:bg-[#4CAF4F] active:text-white">Sign up</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- navber section end -->
+
+    <main>
+      <!-- banner section code start -->
+      <section class="section-sec bg-[#F5F7FA]">
+        <div class="container mx-auto">
+          <!-- ✅ Carousel Container -->
+          <div class="relative overflow-hidden w-full h-[550px] md:h-[500px] lg:h-[500px] px-[20px]" id="carousel">
+            <div class="slides relative w-full h-full flex flex-col items-center justify-center">
+
+              <!-- Slide 1 -->
+              <div class="slide active flex flex-col md:flex-row items-center justify-between px-0 py-16">
+                <div class="">
+                  <h1 class="semibold text-[25px] md:text-[50px] lg:text-[64px] text-gray-800 leading-tight">Lessons and insights <br/><span class="text-green-600">from 8 years</span></h1>
+                  <p class="mt-4 text-gray-500">Where to grow your business as a photographer: site or social media?</p>
+                  <button class="btn btn-success mt-6 text-white">Register</button>
+                </div>
+                <img src="images/banner-image-1.png" class="w-80 md:w-[420px]" alt="slide1"/>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="slide flex flex-col md:flex-row items-center justify-between px-0 py-16">
+                <div class="">
+                  <h1 class="semibold text-[25px] md:text-[50px] lg:text-[64px] text-gray-800 leading-tight">Build your <span class="text-green-600">career</span> with confidence</h1>
+                  <p class="mt-4 text-gray-500">Join thousands of creators learning to scale their presence online.</p>
+                  <button class="btn btn-success mt-6 text-white">Join Now</button>
+                </div>
+                <img src="images/banner-image-2.png" class="w-80 md:w-[420px]" alt="slide2"/>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="slide flex flex-col md:flex-row items-center justify-between px-0 py-16">
+                <div class="">
+                  <h1 class="semibold text-[25px] md:text-[50px] lg:text-[64px] text-gray-800 leading-tight">Grow your <span class="text-green-600">network</span> fast</h1>
+                  <p class="mt-4 text-gray-500">Connect with like-minded creators and professionals.</p>
+                  <button class="btn btn-success mt-6 text-white">Get Started</button>
+                </div>
+                <img src="images/banner-image-3.png" class="w-80 md:w-[420px]" alt="slide3"/>
+              </div>
+            </div>
+
+            <!-- ✅ Dots Indicators (fixed position) -->
+            <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2">
+              <span class="dot h-3 w-3 bg-green-600 rounded-full cursor-pointer transition-all duration-300"></span>
+              <span class="dot h-3 w-3 bg-gray-300 rounded-full cursor-pointer transition-all duration-300"></span>
+              <span class="dot h-3 w-3 bg-gray-300 rounded-full cursor-pointer transition-all duration-300"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner section code end -->
+
+      <!-- our-clients section code start -->
+      <section class="our-clients-sec">
+        <div class="container mx-auto">
+          <div class="our-clients-head py-[40px]">
+            <h1 class="semibold text-[24px] md:text-[36px] lg:text-[36px] text-[#4D4D4D] text-center">Our Clients</h1>
+            <p class="reguler text-[16px] text-[#717171] text-center">We have been working with some Fortune 500+ clients</p>
+          </div>
+          <div class="clients-logo grid grid-cols-4 md:grid-cols-8 lg:grid-cols-8 pb-[40px]">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-1.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-2.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-3.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-4.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-5.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-6.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-7.png" alt="">
+            <img class="px-[25px] md:px-[px] lg:px-[68px] py-[10px] md:py-[0px] lg:py-[0px]" src="images/clint-image-8.png" alt="">
+          </div>
+        </div>
+      </section>
+      <!-- our-clients section code end -->
+
+      <!-- community section code start -->
+      <section class="community-sec pt-[20px]">
+        <div class="container mx-auto">
+          <div class="community-head pb-[10px] md:pb-[20px] lg:pb-[40px]">
+            <h1 class="semibold text-[24px] md:text-[36px] lg:text-[36px] text-[#4D4D4D] text-center">Manage your entire community</h1>
+            <h1 class="semibold text-[24px] md:text-[36px] lg:text-[36px] text-[#4D4D4D] text-center"> in a single system</h1>
+            <p class="reguler text-[16px] text-[#717171] text-center">Who is Nextcent suitable for?</p>
+          </div>
+          <div class="facilities flex justify-between items-center flex-col md:flex-col lg:flex-row pb-[50px]">
+            <div class="facility w-[240px] flex flex-col justify-center items-center py-[20px] md:py-[20px] lg:py-[0px]">
+              <div class="facility-image pb-[10px]">
+                <img src="images/community-image-1.png" alt="">
+              </div>
+              <div class="facility-head text-center">
+                <h1 class="bold text-[28px] text-[#4D4D4D] pb-[5px]">Membership Organisations</h1>
+                <p class="reguler text-[14px] text-[#717171]">Easily manage renewals, payments, and records. Our system automates every step for smooth operation.</p>
+              </div>
+            </div>
+            
+            <div class="facility w-[240px] flex flex-col justify-center items-center py-[20px] md:py-[20px] lg:py-[0px]">
+              <div class="facility-image pb-[10px]">
+                <img src="images/community-image-2.png" alt="">
+              </div>
+              <div class="facility-head text-center">
+                <h1 class="bold text-[28px] text-[#4D4D4D] pb-[5px]">National Associations</h1>
+                <p class="reguler text-[14px] text-[#717171]">Handle members and billing through one smart platform. Automation keeps your network organized and efficient.</p>
+              </div>
+            </div>
+
+            <div class="facility w-[240px] flex flex-col justify-center items-center py-[20px] md:py-[20px] lg:py-[0px]">
+              <div class="facility-image pb-[10px]">
+                <img src="images/community-image-3.png" alt="">
+              </div>
+              <div class="facility-head text-center">
+                <h1 class="bold text-[28px] text-[#4D4D4D] pb-[5px]">Clubs And Groups</h1>
+                <p class="reguler text-[14px] text-[#717171]">Simplify event plans, payments, and member tracking. Automation ensures your club runs smoothly every day.</p>
+              </div>
+            </div>
+
+            <div class="facility w-[240px] flex flex-col justify-center items-center py-[20px] md:py-[20px] lg:py-[0px]">
+              <div class="facility-image pb-[10px]">
+                <img src="images/community-image-4.png" alt="">
+              </div>
+              <div class="facility-head text-center">
+                <h1 class="bold text-[28px] text-[#4D4D4D] pb-[5px]">Our Management And Details</h1>
+                <p class="reguler text-[14px] text-[#717171]">Access insights, track progress, and manage payments. Smart tools help your organization stay efficient always.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- community section code end -->
+      
+      <!-- pixelgrade section code start -->
+      <section class="pixelgrade-sec">
+        <div class="container mx-auto">
+          <div class="pixelgrade grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 px-[30px]">
+            <div class="pixelgrade-image">
+              <img class="w-[350px] h-[400px] md:w-[550px] md:h-[500px] lg:w-[550px] lg:h-[500px]" src="images/pixelgrade-image.png" alt="">
+            </div>
+            <div class="pixelgrade-details flex flex-col justify-center">
+              <h1 class="semibold text-[24px] md:text-[36px] lg:text-[36px] text-[#4D4D4D]">The unseen of spending three</h1>
+              <h1 class="semibold text-[24px] md:text-[36px] lg:text-[36px] text-[#4D4D4D]">years at Pixelgrade</h1>
+              <div class="details pt-[16px] pb-[30px]">
+                <p class="reguler text-[14px] text-[#717171] text-justify md:text-start lg:text-start">Spending three years at Pixelgrade has been a journey of growth, creativity, and collaboration. From tackling challenges to celebrating milestones, every moment shaped our story. We learned, evolved, and pushed boundaries together as a passionate team. These years reflect our commitment to excellence and meaningful design. The experience continues to inspire us to create with purpose and heart. Looking ahead, we’re excited to keep innovating and making a lasting impact.</p>
+              </div>
+              <div class="button w-[150px] h-[50px] text-center py-[15px] rounded-[4px] bg-[#4CAF4F] mx-auto md:mx-0 lg:mx-0 mb-[50px] md:mb-[50px] lg:mb-[0px]">
+                <a href="#" class="medium text-[16px] text-white">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- pixelgrade section code end -->
+
+      <!-- reinvent section code start -->
+      <section class="reinvent-sec flex items-center h-[550px] md:h-[300px] lg:h-[300px] bg-[#F5F7FA]">
+        <div class="container mx-auto">
+          <div class="reinvent grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 px-[30px]">
+            <div class="reinvent-head text-center md:text-start lg:text-start">
+              <h1 class="semibold text-[24px] md:text-[30px] lg:text-[36px] text-[#4D4D4D]">Helping a local</h1>
+              <h1 class="semibold text-[24px] md:text-[30px] lg:text-[36px] text-[#4CAF4F]">business reinvent itself</h1>
+              <p class="reguler text-[14px] md:text-[14px] lg:text-[16px] text-[#18191F] pb-[16px] md:pb-[0px] lg:pb-[0px]">We reached here with our hard work and dedication</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
+              <div class="reinvent-counter flex items-center justify-center md:justify-start lg:justify-start pb-[20px] md:pb-[0px] lg:pb-[0px] ml-[15px]">
+                <div class="counter-image pr-[16px]">
+                  <img src="images/reinvent-image-1.png" alt="">
+                </div>
+                <div class="counter-number">
+                  <h1 id="membersCounter" class="bold text-[28px] text-[#4D4D4D]">0</h1>
+                  <p class="reguler text-[16px] text-[#717171]">Members</p>
+                </div>
+              </div>
+
+              <div class="reinvent-counter flex items-center justify-center md:justify-start lg:justify-start pb-[20px] md:pb-[0px] lg:pb-[0px]">
+                <div class="counter-image pr-[16px]">
+                  <img src="images/reinvent-image-2.png" alt="">
+                </div>
+                <div class="counter-number">
+                  <h1 id="clubsCounter" class="bold text-[28px] text-[#4D4D4D]">0</h1>
+                  <p class="reguler text-[16px] text-[#717171]">Clubs</p>
+                </div>
+              </div>
+
+              <div class="reinvent-counter flex items-center justify-center md:justify-start lg:justify-start pb-[20px] md:pb-[0px] lg:pb-[0px] ml-[15px]">
+                <div class="counter-image pr-[16px]">
+                  <img src="images/reinvent-image-3.png" alt="">
+                </div>
+                <div class="counter-number">
+                  <h1 id="eventsCounter" class="bold text-[28px] text-[#4D4D4D]">0</h1>
+                  <p class="reguler text-[16px] text-[#717171]">Event Bookings</p>
+                </div>
+              </div>
+
+              <div class="reinvent-counter flex items-center justify-center md:justify-start lg:justify-start pb-[20px] md:pb-[0px] lg:pb-[0px]">
+                <div class="counter-image pr-[16px]">
+                  <img src="images/reinvent-image-4.png" alt="">
+                </div>
+                <div class="counter-number">
+                  <h1 id="paymentsCounter" class="bold text-[28px] text-[#4D4D4D]">0</h1>
+                  <p class="reguler text-[16px] text-[#717171]">Payments</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- reinvent section code end -->
+
+      <!-- design-your-site section code start -->
+      <section class="design-your-site-sec my-[50px]">
+        <div class="container mx-auto">
+          <div class="design-your-site grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 px-[30px]">
+            <div class="design-your-site-image">
+              <img class="w-[350px] h-[400px] md:w-[550px] md:h-[500px] lg:w-[550px] lg:h-[500px] pb-[30px] md:pb-[30px] lg:pb-[0px]" src="images/design-your site-image.png" alt="">
+            </div>
+            <div class="design-your-site-details flex flex-col justify-center">
+              <h1 class="semibold text-[20px] md:text-[36px] lg:text-[36px] text-[#4D4D4D]">How to design your site footer like</h1>
+              <h1 class="semibold text-[20px] md:text-[36px] lg:text-[36px] text-[#4D4D4D]">we did</h1>
+              <div class="details pt-[16px] pb-[30px]">
+                <p class="reguler text-[14px] text-[#717171] text-justify md:text-start lg:text-start">Creating a well-structured modern website footer enhances both usability and overall visual balance effectively. Start by organizing key sections like quick links, contact info, and social media icons. Maintain consistent spacing, colors, and typography for a clean look. Use Tailwind CSS or similar frameworks for responsive design. Include clear call-to-actions such as “Subscribe” or “Contact Us.” Finally, test across devices to ensure the footer looks great everywhere.</p>
+              </div>
+              <div class="button w-[150px] h-[50px] text-center py-[15px] rounded-[4px] bg-[#4CAF4F] mx-auto md:mx-0 lg:mx-0 mb-[50px] md:mb-[50px] lg:mb-[0px]">
+                <a href="#" class="medium text-[16px] text-white">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- design-your-site section code end -->
+
+      <!-- tim-smith section code start -->
+      <section class="tim-smith-sec flex items-center h-[500px] md:h-[400px] lg:h-[400px] bg-[#F5F7FA] mt-[50px]">
+        <div class="container mx-auto">
+          <div class="tim-smith grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 px-[30px]">
+            <div class="tim-smith-image col-span-1 mt-[550px] md:mt-[400px] lg:mt-[0px] pb-[30px] md:pb-[30px] lg:pb-[0px] mx-auto">
+              <img src="images/tim-smith-image.png" alt="">
+            </div>
+            <div class="tim-smith-details flex flex-col justify-center col-span-2">
+              <p class="medium text-[16px] text-[#717171] text-justify pb-[30px]">Working with this platform has truly transformed how our team collaborates and manages events. The intuitive design and smooth functionality make every task faster and easier. We can now focus more on performance and less on administrative work. The support team has been incredibly responsive and helpful throughout. It’s refreshing to use a system that actually understands our needs. Overall, it’s been a game-changer for our organization and our members alike. The analytics and reporting tools also give us valuable insights into participation and engagement. Customization options allow us to tailor everything to our brand identity. Communication between teams has become much clearer and more efficient. I’d confidently recommend it to any organization looking to modernize their management process. It has truly set a new standard for how efficiently we operate as a team.</p>
+              <p class="semibold text-[20px] text-[#4CAF4F] pb-[10px]">Tim Smith</p>
+              <p class="reguler text-[16px] text-[#89939E] pb-[20px]">British Dragon Boat Racing Association</p>
+              <div class="flex flex-col md:flex-col lg:flex-row justify-between">
+                <div class="logo grid grid-cols-4 md:grid-cols-4 lg:grid-cols-9 md:w-[707px] lg:w-[600px] lg:h-[60px] gap-5 md:gap-5 lg:gap-8 py-[10px] pb-[20px]">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-1.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-2.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-3.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-4.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-5.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-6.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-7.png" alt="">
+                  <img class="mx-auto md:mx-auto lg:mx-[0px]" src="images/clint-image-8.png" alt="">
+                </div>
+                <div class="flex items-center justify-center md:justify-center lg:justify-end">
+                  <a href="#"><span class="semibold text-[20px] text-[#4CAF4F]">Meet all customers <i class="fa-solid fa-arrow-right-long"></i></span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- tim-smith section code end -->
+
+      <!-- caring section code start -->
+      <section class="caring-sec mt-[50px]">
+        <div class="container mx-auto">
+          <div class="caring-head pb-[20px] md:pb-[20px] lg:pb-[40px] px-[30px] md:px-[0px] lg:px-[0px] mt-[650px] md:mt-[480px] lg:mt-[60px]">
+            <h1 class="semibold text-[24px] md:text-[36px] lg:text-[36px] text-[#4D4D4D] text-center">Caring is the new marketing</h1>
+            <p class="reguler text-[16px] text-[#717171] text-center">The Nexcent blog is the best place to read about the latest membership insights,</p>
+            <p class="reguler text-[16px] text-[#717171] text-center">trends and more. See who's joining the community, read about how our community</p>
+            <p class="reguler text-[16px] text-[#717171] text-center">are increasing their membership income and lot's more.​</p>
+          </div>
+          <div class="caring-cards relative grid grid-cols-1 lg:grid-cols-4 gap-0 md:gap-0 lg:gap-5 px-[30px] md:px-[0px] lg:px-[0px]">
+            <div class="caring-card">
+              <img class="w-full h-full" src="images/caring-image-1.png" alt="">
+              <div class="card-text absolute top-[190px] left-[55px] lg:top-[203px] md:top-[528px] md:left-[160px] lg:left-[34px] mx-auto w-[300px] md:w-[450px] lg:w-[300px] bg-[#ffffff] shadow-[0_4px_10px_rgba(171,190,209,0.4)] rounded-[8px] p-[16px]">
+                <p class="semibold text-[20px] text-[#717171] text-center pb-[16px]">Connect deeply with people beyond every single product</p>
+                <a href="#"><span class="semibold flex justify-center items-center text-[20px] text-[#4CAF4F]">Readmore<i class="fa-solid fa-arrow-right-long pl-[10px]"></i></span></a>
+              </div>
+            </div>
+            <div class="caring-card mt-[110px] md:mt-[100px] lg:mt-[0px]">
+              <img class="w-full h-full" src="images/caring-image-2.png" alt="">
+              <div class="card-text absolute top-[575px] left-[55px] lg:top-[203px] md:top-[1224px] md:left-[160px] lg:left-[423px] mx-auto w-[300px] md:w-[450px] lg:w-[300px] bg-[#ffffff] shadow-[0_4px_10px_rgba(171,190,209,0.4)] rounded-[8px] p-[16px]">
+                <p class="semibold text-[20px] text-[#717171] text-center pb-[16px]">Build lasting trust through every real human interaction</p>
+                <a href="#"><span class="semibold flex justify-center items-center text-[20px] text-[#4CAF4F]">Readmore<i class="fa-solid fa-arrow-right-long pl-[10px]"></i></span></a>
+              </div>
+            </div>
+            <div class="caring-card mt-[110px] md:mt-[100px] lg:mt-[0px]">
+              <img class="w-full h-full" src="images/caring-image-3.png" alt="">
+              <div class="card-text absolute top-[957px] left-[55px] lg:top-[203px] md:top-[1922px] md:left-[160px] lg:left-[813px] mx-auto w-[300px] md:w-[450px] lg:w-[300px] bg-[#ffffff] shadow-[0_4px_10px_rgba(171,190,209,0.4)] rounded-[8px] p-[16px]">
+                <p class="semibold text-[20px] text-[#717171] text-center pb-[16px]">Create truly meaningful moments that genuinely always matter</p>
+                <a href="#"><span class="semibold flex justify-center items-center text-[20px] text-[#4CAF4F]">Readmore<i class="fa-solid fa-arrow-right-long pl-[10px]"></i></span></a>
+              </div>
+            </div>
+            <div class="caring-card mt-[110px] md:mt-[100px] lg:mt-[0px]">
+              <img class="w-full h-full" src="images/caring-image-4.png" alt="">
+              <div class="card-text absolute top-[1340px] left-[55px] lg:top-[203px] md:top-[2618px] md:left-[160px] lg:left-[1202px] mx-auto w-[300px] md:w-[450px] lg:w-[300px] bg-[#ffffff] shadow-[0_4px_10px_rgba(171,190,209,0.4)] rounded-[8px] p-[16px]">
+                <p class="semibold text-[20px] text-[#717171] text-center pb-[16px]">Grow your brand with genuine human-centered lasting empathy</p>
+                <a href="#"><span class="semibold flex justify-center items-center text-[20px] text-[#4CAF4F]">Readmore<i class="fa-solid fa-arrow-right-long pl-[10px]"></i></span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- caring section code end -->
+
+      <!-- pellentesque section code start -->
+      <section class="pellentesque-sec bg-[#F5F7FA] h-[235px] md:h-[340px] lg:h-[340px] mt-[150px]">
+        <div class="container mx-auto">
+          <div class="pellentesque-text text-center px-[30px] md:px-[0px] lg:px-[0px] py-[30px] md:py-[30px] lg:py-[30px]">
+            <h1 class="semibold text-[30px] md:text-[64px] lg:text-[64px] text-[#263238]">Pellentesque suscipit</h1>
+            <h1 class="semibold text-[30px] md:text-[64px] lg:text-[64px] text-[#263238]">fringilla libero eu.</h1>
+          </div>
+          <div class="pellentesque-btn flex justify-center mb-[50px]">
+            <a href="#"><span class="text-white px-[40px] py-[20px] bg-[#4CAF4F] rounded-[4px]">Get a Demo <i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+      </section>
+      <!-- pellentesque section code end -->
+    </main>
+
+    <footer>
+      <!-- footer section start -->
+      <section class="footer-sec text-white py-[70px] bg-[#263238]">
+        <div class="container mx-auto">
+          <div class="footer grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 px-[30px]">
+            <div class="flex flex-col justify-center md:justify-center lg:justify-start col-span-1">
+              <img class="pb-[40px]" src="images/footer-logo.png" alt="">
+              <p class="reguler text-[20px] md:text-[16px] lg:text-[16px] text-[#F5F7FA]">Copyright © 2025 Nexcent Ltd.</p>
+              <p class="reguler text-[20px] md:text-[16px] lg:text-[16px] text-[#F5F7FA] pb-[40px]">All Rights Reserved</p>
+              <div class="icons grid grid-cols-4 gap-5">
+                <div class="instagram flex justify-center items-center w-[40px] h-[40px] text-[#ffffff] bg-[#3c464c] rounded-[50%]">
+                  <a href="#"><i class="fa-brands fa-instagram text-[20px]"></i></a>
+                </div>
+                <div class="dribbble flex justify-center items-center w-[40px] h-[40px] text-[#ffffff] bg-[#3c464c] rounded-[50%]">
+                  <a href="#"><i class="fa-brands fa-dribbble text-[20px]"></i></a>
+                </div>
+                <div class="twitter flex justify-center items-center w-[40px] h-[40px] text-[#ffffff] bg-[#3c464c] rounded-[50%]">
+                  <a href="#"><i class="fa-brands fa-twitter text-[20px]"></i></a>
+                </div>
+                <div class="youtube flex justify-center items-center w-[40px] h-[40px] text-[#ffffff] bg-[#3c464c] rounded-[50%]">
+                  <a href="#"><i class="fa-brands fa-youtube text-[20px]"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-span-2">
+              <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="w-[320px]">
+                  <h5 class="semibold text-[25px] pb-[30px]">Company</h5>
+                  <ul>
+                    <li class="reguler text-[16px] pb-[12px]">About us</li>
+                    <li class="reguler text-[16px] pb-[12px]">Blog</li>
+                    <li class="reguler text-[16px] pb-[12px]">Contact us</li>
+                    <li class="reguler text-[16px] pb-[12px]">Pricing</li>
+                    <li class="reguler text-[16px]">Testimonials</li>
+                  </ul>
+                </div>
+                <div class="w-[320px]">
+                  <h5 class="semibold text-[25px] pb-[30px]">Support</h5>
+                  <ul>
+                    <li class="reguler text-[16px] pb-[12px]">Help center</li>
+                    <li class="reguler text-[16px] pb-[12px]">Terms of service</li>
+                    <li class="reguler text-[16px] pb-[12px]">Legal</li>
+                    <li class="reguler text-[16px] pb-[12px]">Privacy policy</li>
+                    <li class="reguler text-[16px]">Status</li>
+                  </ul>
+                </div>
+                <div class="w-[320px]">
+                  <h5 class="semibold text-[25px] pb-[30px]">Stay up to date</h5>
+                  <div class="flex items-center bg-[#4b565b] rounded-lg px-4 py-2 w-[300px] h-[50px]">
+                    <input type="email" placeholder="Your email address" class="bg-transparent text-white placeholder-gray-300 border-0 focus:outline-none flex-1"/>
+                    <i class="fa-regular fa-paper-plane text-white text-lg cursor-pointer"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- footer section end -->
+    </footer>
+
+
+    <script src="js/custom.js"></script>
+  </body>
+</html>

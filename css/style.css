@@ -1,0 +1,69 @@
+*{
+    scroll-behavior: smooth;
+}
+
+/* inter font */
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url('../fonts/Inter/Inter_18pt-Light.ttf');
+}
+
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url('../fonts/Inter/Inter_18pt-Regular.ttf');
+}
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url('../fonts/Inter/Inter_18pt-Medium.ttf');
+}
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url('../fonts/Inter/Inter_18pt-Bold.ttf');
+}
+
+.light{
+  font-weight: 300;
+  font-family: "Inter", sans-serif;
+}
+
+.reguler{
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.medium{
+  font-weight: 500;
+  font-family: "Inter", sans-serif;
+}
+  
+.semibold{
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+}
+.bold{
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+}
+
+/* banner slider section start */
+.slide {
+  opacity: 0;
+  transform: translateX(100%);
+  transition: all 0.8s ease-in-out;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: translateX(0);
+  position: relative;
+}
+
+.slide.prev {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+  /* banner slider section end */
